@@ -3,13 +3,19 @@
 Writes the arena champion pitch to /output/entry.txt (or
 $MAKEFUN_OUTPUT_DIR/entry.txt). Stdlib only, deterministic, no network.
 
-Arena: 12 candidates, all checked against protein maths first
-(280g high-protein flour 34g + 180g chicken breast 56g + 120g
-mozzarella 24g + 80g Greek yogurt and one egg ~11g = ~125g in
-one kilo), then duelled pairwise two ways. Champion C12 won
-4-0 against the shortlist and beat the gold set on criteria
-1-2: it keeps the 1 kg high-protein pizza as its subject and
-proves the protein with per-ingredient amounts, honestly counted.
+Arena: 12 candidates, all checked against protein maths first,
+then duelled pairwise two ways. Champion C12 won 4-0 against
+the shortlist and beat the gold set on criteria 1-2: it keeps
+the 1 kg high-protein pizza as its subject and proves the
+protein with per-ingredient amounts, honestly counted.
+
+Protein maths behind the pitch (per 100 g: high-protein flour
+~12 g, chicken breast ~31 g, mozzarella ~20 g, Greek yogurt
+~10 g, egg ~13 g):
+  280 g flour -> ~34 g, 180 g chicken -> ~56 g,
+  120 g mozzarella -> ~24 g, 80 g yogurt + 1 egg -> ~14 g.
+  Total ~128 g, claimed conservatively as ~125 g in one kilo.
+  No powder, no inflated numbers.
 """
 
 import os
